@@ -137,7 +137,7 @@
       "UClwITvsAr6JnpLmGufudiTw", // MrBeast (Japan)
       "UCbHU7ouxaMgfyWSUtI4QK8Q", // MrBeast (Arabic)
       "UCNAhW2oJvy_FUU082pEDspA", // MrBeast (Spanish)
-      "UCggERuskO1F6XKwor-Pvkww", // MrBeast (Brasil)
+     // "UCggERuskO1F6XKwor-Pvkww", // MrBeast (Brasil) 
       "UCbf2Ozi4BF34AY3t3rHj9IA", // MrBeast (France)
       "UCUaT_39o1x6qWjz7K2pWcgw", // Beast Reacts
       "UCneluyh2H6gU7v8gU8El-Cg", // Beast Reacts (Portugese)
@@ -171,6 +171,10 @@
       "UCQrCoBkWDTFmu9JrVbqaa7Q", // mrbeast.store
       "UCRC66Z1rtkjsxlvTrzElWWA", // PewDiePieSubbots
 	  "UC2LMZAsIRgi3uVf7px4qdgg", // Vyro
+	  "UCa7whDsGQeddnz8L7gsQ-ag", // TasteBuds
+	  "UCAnDHIfe1QSfb4ETM7ACnVg", // Step
+	  "UC3xSZ9GilL-bhz5fiXayquQ", // Beast Philanthropy - Topic
+	  "UC2XjDHcw_27JQKT8nn4H4Rg", // BeastMister
     ];
     var number = 0;
     var work = [];
@@ -221,7 +225,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const ids = Channels.join(",");
     let newSubCount = "0";
 
-    const response = await axios.get("https://ests.sctools.org/api/get/" + ids)
+    const response = await axios.get("https://ests.sctools.org/api/get/channel/" + ids)
       let number = 0;
       for (let i = 0; i < Channels.length; i++) {
         number += response.data[i]?.stats?.estCount || 0;
